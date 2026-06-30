@@ -1,0 +1,11 @@
+# Ignore VirtualBox disk images
+*.vdi
+*.vmdk
+*.vhd
+
+# Ignore NVRAM
+*.nvram
+
+# Ignore logs
+Logs/
+*.log
